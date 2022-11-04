@@ -8,4 +8,3 @@ Welcome to the -hw-keyboard-guide wiki!
 | [ZSA Moonlander Mark I](https://zsa.io/) | Custom | $365 | Нет | Да | Да | Колумнарная, тамбкластер 3+3 клавиши
 | [ErgoDox EZ](https://ergodox-ez.com/) | Custom | $325 | Нет | Да | Да | Колумнарная, длинные клавиши по бокам каждой части, тамбкластер 6+3 клавиши, есть backlit
 | [Plank EZ](https://ergodox-ez.com) | 60% | $245 | Нет | Да | Нет | Ортолинейная
-| [The Uni v4](https://stenokeyboards.com/products/the-uni-v4) | Custom | $100 | Нет | Да | Fixed-Split | Стенография, Gemini PR
